@@ -1,9 +1,7 @@
 #%%
 import json
-import pandas as pd
 import json
 from sacrebleu.metrics.bleu import BLEU
-from sacrebleu.metrics.ter import TER
 from sacrebleu.metrics.chrf import CHRF
 import numpy as np
 
